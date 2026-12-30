@@ -1,0 +1,6 @@
+{
+  "name": "NexoHelper",
+  "description": "Standalone chess analysis studio powered by Stockfish 19 with multi-PV best move arrows, move classification, opening encyclopedia, PGN tools, and English/Romanian support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
